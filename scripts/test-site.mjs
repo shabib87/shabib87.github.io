@@ -60,7 +60,7 @@ test('known Mermaid source maps to a local SVG; unknown diagrams fail closed',as
  assert.throws(()=>plugin()({type:'root',children:[{type:'code',lang:'mermaid',value:'flowchart LR; A-->B'}]}),/Unreviewed Mermaid/);
 });
 test('publication profile is explicit and validation CI has no deployment permissions',()=>{
- const publishing=JSON.parse(read('publishing.config.json'));assert.equal(typeof publishing.publicationEnabled,'boolean');assert.equal(publishing.analytics.enabled,false);
+ const publishing=JSON.parse(read('publishing.config.json'));assert.equal(typeof publishing.publicationEnabled,'boolean');assert.equal(typeof publishing.analytics.enabled,'boolean');assert.equal(publishing.analytics.productionOnly,true);assert.equal(publishing.analytics.endpoint,'https://codewithshabib.goatcounter.com/count');assert.equal(publishing.analytics.script,'https://gc.zgo.at/count.js');
  const ci=read('.github/workflows/validate-astro-candidate.yml');assert.match(ci,/contents: read/);assert.doesNotMatch(ci,/pages: write|id-token: write|deploy-pages|git push/);
  for(const use of ci.matchAll(/uses:\s*([^\s#]+)/g))assert.match(use[1],/@[a-f0-9]{40}$/);
 });

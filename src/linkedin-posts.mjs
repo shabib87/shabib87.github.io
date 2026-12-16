@@ -1,7 +1,7 @@
 // Manually curated public links, not a live feed. Update this file only for a swap.
 // Titles are retained approved wording or a verbatim opening excerpt; no dates inferred.
 export const linkedInPosts=[
- {id:'kanban-linkedin',title:'why I tend to prefer Kanban over Scrum',href:'https://www.linkedin.com/feed/update/urn:li:activity:7536055783344574465/',enabled:true,titleSource:'Verbatim opening-sentence excerpt',verification:'Signed-out public web fetch exposed author and full post; newer relative label than AI-native.'},
+ {id:'kanban-linkedin',title:'Why I tend to prefer Kanban over Scrum',href:'https://www.linkedin.com/feed/update/urn:li:activity:7536055783344574465/',enabled:true,titleSource:'Verbatim opening-sentence excerpt',verification:'Signed-out public web fetch exposed author and full post; newer relative label than AI-native.'},
  {id:'ai-native-linkedin',title:'What does it mean to be AI-native?',href:'https://www.linkedin.com/feed/update/urn:li:activity:7533519218743369729/',enabled:true,titleSource:'Previously approved title retained; post text reverified',verification:'Signed-out public web fetch exposed author and full post.'}
 ];
 export function validatedLinkedInNote(note) {

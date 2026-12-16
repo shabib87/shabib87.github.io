@@ -39,6 +39,18 @@ const rssHref = "/feed.xml";
     <meta name="generator" content={Astro.generator} />
     {!publishing.publicationEnabled && <meta name="robots" content="noindex, nofollow" />}
 
+    {publishing.publicationEnabled && publishing.analytics.enabled && (
+      <script is:inline id="goatcounter-loader" define:vars={{canonicalOrigin: publishing.canonicalOrigin, endpoint: publishing.analytics.endpoint, loader: publishing.analytics.script}}>
+        if (window.location.origin === new URL(canonicalOrigin).origin) {
+          const script = document.createElement("script");
+          script.async = true;
+          script.dataset.goatcounter = endpoint;
+          script.src = loader;
+          document.head.appendChild(script);
+        }
+      </script>
+    )}
+
     <!-- Font -->
 
     <!-- Primary meta -->
