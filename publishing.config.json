@@ -1,5 +1,5 @@
 {
-  "publicationEnabled": false,
+  "publicationEnabled": true,
   "canonicalOrigin": "https://www.codewithshabib.com/",
   "githubPages": {
     "source": "main",
