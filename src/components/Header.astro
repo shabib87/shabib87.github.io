@@ -1,0 +1,38 @@
+---
+import Search from '@/assets/material/search.svg';
+import Menu from '@/assets/material/menu.svg';
+import Close from '@/assets/material/close.svg';
+import Moon from '@/assets/material/dark_mode.svg';
+import Sun from '@/assets/material/light_mode.svg';
+import GitHubMark from '@/assets/icons/socials/github.svg';
+import config from '@/config';
+const github=config.socials.find(s=>s.name==='github');
+---
+<a id="skip-to-content" class="site-skip" href="#main-content">Skip to content</a>
+<header class="site-header app-layout">
+  <div class="header-row">
+    <a class="site-brand" href="/">Code with Shabib</a>
+    <div class="header-tools">
+      <a class="icon-control" href="/search/" aria-label="Search writing" title="Search writing"><Search aria-hidden="true" focusable="false" /></a>
+      <button class="icon-control" id="theme-btn" type="button" aria-label="Switch color theme" title="Switch color theme"><Moon class="moon" aria-hidden="true" focusable="false"/><Sun class="sun" aria-hidden="true" focusable="false"/></button>
+      <button class="icon-control" id="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="menu-items"><Menu id="menu-icon" aria-hidden="true" focusable="false"/><Close id="close-icon" class="hidden" aria-hidden="true" focusable="false"/></button>
+    </div>
+  </div>
+  <nav id="menu-items" aria-label="Main navigation" hidden><a href="/posts/">Writing</a><a href="/about/">About</a><a href="/archive/">Archive</a><a href="/feed.xml">RSS</a>{github && <a href={github.url}><GitHubMark aria-hidden="true" focusable="false" />GitHub</a>}</nav>
+</header>
+<script>
+function setupMenu(){
+ const btn=document.querySelector<HTMLButtonElement>('#menu-btn');
+ const menu=document.querySelector<HTMLElement>('#menu-items');
+ if(!btn||!menu)return;
+ function setOpen(open:boolean){menu!.hidden=!open;btn!.setAttribute('aria-expanded',String(open));btn!.setAttribute('aria-label',open?'Close navigation':'Open navigation');document.querySelector('#menu-icon')?.classList.toggle('hidden',open);document.querySelector('#close-icon')?.classList.toggle('hidden',!open);}
+ btn.addEventListener('click',()=>setOpen(btn.getAttribute('aria-expanded')!=='true'));
+ menu.addEventListener('keydown',e=>{if(e.key==='Escape'){setOpen(false);btn.focus();}});
+}
+setupMenu();
+document.addEventListener('astro:after-swap',setupMenu);
+</script>
+<style>
+.site-header{padding-top:16px}.header-row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--border);padding-bottom:16px}.site-brand{font-family:"Space Grotesk",sans-serif;font-weight:400;font-size:20px;line-height:26px;color:var(--foreground);text-decoration:none;min-width:0}.header-tools{display:flex;flex:none;gap:2px}.icon-control{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:var(--accent);padding:10px;border-radius:0}.icon-control:hover{background:var(--muted)}.icon-control :global(svg){height:24px;width:24px;fill:currentColor}.icon-control :global(.sun){display:none}:global([data-theme="dark"]) .icon-control :global(.moon){display:none}:global([data-theme="dark"]) .icon-control :global(.sun){display:block}nav{padding:12px 0;border-bottom:1px solid var(--border);display:flex;gap:12px;flex-wrap:wrap}nav[hidden]{display:none}nav :global(svg){width:20px;height:20px;flex:none}nav a{gap:8px;min-height:44px;display:inline-flex;align-items:center;padding:0 6px}.site-skip{position:fixed;left:16px;top:-200px;z-index:100;background:var(--background);color:var(--accent);padding:12px}.site-skip:focus{top:12px}
+@media(min-width:640px){.site-header{padding-top:20px}.site-brand{font-size:22px}}
+</style>

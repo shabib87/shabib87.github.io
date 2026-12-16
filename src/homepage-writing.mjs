@@ -1,0 +1,9 @@
+export const homepageArticles=[
+{id:'the-invisible-bug-how-silent-assumptions-sabotage-mobile-systems',theme:'Mobile systems',title:'The Invisible Bug',description:'How silent assumptions sabotage mobile systems.',href:'/the-invisible-bug-how-silent-assumptions-sabotage-mobile-systems/'},
+{id:'understanding-llms-context-windows-and-token-limits',theme:'Platform & AI',title:'Understanding LLMs: Context Windows and Token Limits',description:'How tokens and context limits shape a model’s working memory.',href:'/understanding-llms-context-windows-and-token-limits/'},
+{id:'architecting-for-testability-in-swift-with-mockable-spyable-and-swift-testing-framework',theme:'Mobile systems',title:'Architecting for Testability in Swift',description:'Design Swift boundaries and test doubles for reliable async tests.',href:'/architecting-for-testability-in-swift-with-mockable-spyable-and-swift-testing-framework/'},
+{id:'building-a-mcp-rag-server-enhancing-developer-tools-with-contextual-documentation-search',theme:'Platform & AI',title:'Building a MCP RAG Server',description:'Bring contextual documentation search into the editor with MCP and RAG.',href:'/building-a-mcp-rag-server-enhancing-developer-tools-with-contextual-documentation-search/'},
+{id:'mock-dependencies-in-swift-unit-test',theme:'Mobile systems',title:'Mocking Dependencies in Swift Unit Tests',description:'Use protocols and constructor injection to test without the real keychain.',href:'/mock-dependencies-in-swift-unit-test/'},
+{id:'ai-assisted-workflows-back-to-software-engineering-principles',theme:'Platform & AI',title:'AI-Assisted Workflows',description:'Keep engineering boundaries and contracts above changing AI tools.',href:'/ai-assisted-workflows-back-to-software-engineering-principles/'}
+];
+export function getHomepageWriting(){return [...homepageArticles];}

@@ -1,0 +1,224 @@
+{
+  "reset-core-data-database-inside-application": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "core-data"
+  ],
+  "about-delegation-part-1": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c"
+  ],
+  "about-delegation-part-2": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c"
+  ],
+  "about-delegation-part-3": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c"
+  ],
+  "objective-c-space-for-every-three-digits-of-a-number": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c"
+  ],
+  "shviewpager-custom-control-for-ios": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "cocoapods"
+  ],
+  "creating-your-own-cocoapod": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "cocoapods"
+  ],
+  "power-of-inheritance": [
+    "blog",
+    "programming",
+    "object-oriented-design",
+    "ios-programming",
+    "oop"
+  ],
+  "shtwodimensionalarray-a-simple-and-easy-to-use-two-dimensional-array-for-ios-applications": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "cocoapods"
+  ],
+  "shviewpager-android-like-view-pager-control-for-ios-version-2-finally": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "cocoapods"
+  ],
+  "delegation-in-ios-and-cocoa": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "design-patterns",
+    "structural-patterns",
+    "object-oriented-design",
+    "swift",
+    "ios-programming"
+  ],
+  "strong-vs-weak-reference-in-cocoa": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "swift",
+    "ios-programming"
+  ],
+  "uitextview-with-similar-look-like-round-rect-uitextfield": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "swift",
+    "ios-programming"
+  ],
+  "introduction-to-strategy-pattern": [
+    "blog",
+    "programming",
+    "design-patterns",
+    "behavioral-patterns",
+    "object-oriented-design",
+    "swift",
+    "ios-programming"
+  ],
+  "dealing-with-telescopic-constructors-anti-pattern": [
+    "blog",
+    "programming",
+    "design-patterns",
+    "anti-patterns",
+    "swift",
+    "ios"
+  ],
+  "singletons-pattern-or-anti-pattern": [
+    "blog",
+    "programming",
+    "design-patterns",
+    "ios",
+    "swift"
+  ],
+  "memory-management-in-swift-strong-reference-retain-cycle": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "swift",
+    "ios-programming"
+  ],
+  "better-architecture-in-ios-breaking-down-massive-view-controller-using-solid-mvp-for-dummies": [
+    "blog",
+    "programming",
+    "ios-programming",
+    "objective-c",
+    "swift",
+    "ios-programming"
+  ],
+  "how-to-create-a-swiftui-collectionview": [
+    "blog",
+    "programming",
+    "swift",
+    "swiftui",
+    "combine",
+    "ios-programming"
+  ],
+  "mock-dependencies-in-swift-unit-test": [
+    "blog",
+    "programming",
+    "protocol-oriented-programming",
+    "software-development",
+    "solid",
+    "swift",
+    "unit-testing",
+    "ios-programming"
+  ],
+  "the-invisible-bug-how-silent-assumptions-sabotage-mobile-systems": [
+    "blog",
+    "mobile-engineering",
+    "debugging",
+    "software-architecture",
+    "systems-thinking"
+  ],
+  "designing-for-ambiguity-from-chaos-to-clarity": [
+    "blog",
+    "software-design",
+    "mobile-development",
+    "system-thinking",
+    "engineering-leadership"
+  ],
+  "building-a-mcp-rag-server-enhancing-developer-tools-with-contextual-documentation-search": [
+    "blog",
+    "developer-tools",
+    "mcp",
+    "rag"
+  ],
+  "architecting-for-testability-in-swift-with-mockable-spyable-and-swift-testing-framework": [
+    "blog",
+    "swift",
+    "swift-testing",
+    "testing",
+    "testability",
+    "clean-architecture",
+    "mockable",
+    "spyable",
+    "swiftui",
+    "swift-testing-framework",
+    "unit-testing",
+    "dependency-injection",
+    "swift-testing-tools"
+  ],
+  "understanding-llms-context-windows-and-token-limits": [
+    "blog",
+    "AI",
+    "LLMs",
+    "GenerativeAI",
+    "PromptEngineering"
+  ],
+  "what-is-tokenization-and-why-it-matters-for-everyday-ai": [
+    "blog",
+    "AI",
+    "GenerativeAI",
+    "PromptEngineering",
+    "Tokenization"
+  ],
+  "the-cost-of-ignoring-platform-power-in-mobile-development": [
+    "blog",
+    "ios",
+    "react-native",
+    "architecture"
+  ],
+  "the-quiet-sabotage-how-frontend-framing-undercuts-mobile-teams": [
+    "blog",
+    "architecture",
+    "leadership"
+  ],
+  "ai-assisted-workflows-back-to-software-engineering-principles": [
+    "blog",
+    "ai",
+    "developer-tools",
+    "architecture"
+  ],
+  "using-notion-as-shared-memory-across-claude-surfaces": [
+    "blog",
+    "ai",
+    "developer-tools",
+    "architecture"
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "the-cost-of-ignoring-platform-power-in-mobile-development",
+    "originalCaption": "<figcaption>Photo by <a href=\"https://unsplash.com/@kellysikkema\">Kelly Sikkema</a> on <a href=\"https://unsplash.com/\">Unsplash</a></figcaption>",
+    "correctedCaption": "<figcaption>Photo by <a href=\"https://unsplash.com/@cgower\">Christopher Gower</a> on <a href=\"https://unsplash.com/\">Unsplash</a></figcaption>",
+    "officialPhoto": "https://unsplash.com/photos/a-macbook-with-lines-of-code-on-its-screen-on-a-busy-desk-m_HRfLhgABo",
+    "officialAuthor": "https://unsplash.com/@cgower",
+    "imageUnchanged": "photo-1498050108023-c5249f4df085",
+    "scope": "Only the caption author and profile link change. Normalize that exact single correction before checking the original historical body hash."
+  }
+]

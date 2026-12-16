@@ -1,0 +1,25 @@
+/* Public reading typography; original article HTML and IDs remain untouched. */
+body{font-family:"IBM Plex Sans",Arial,sans-serif;font-size:18px;line-height:28px;font-weight:400;font-variation-settings:normal}
+main{min-width:0}p,li{overflow-wrap:break-word}
+a{color:var(--accent);text-decoration-line:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--focus)!important;outline-offset:4px!important}
+h1,h2,h3,h4,h5,h6{font-family:"Space Grotesk",Arial,sans-serif;font-weight:400!important;font-style:normal}
+.app-prose{font-size:18px;line-height:28px;max-width:68ch}
+.app-prose p,.app-prose li{font-family:"IBM Plex Sans",Arial,sans-serif;font-size:18px;line-height:28px}
+.app-prose h2,.app-prose h3,.app-prose h4{font-weight:400!important;font-style:normal}
+.app-prose h2{font-size:26px;line-height:34px}.app-prose h3{font-size:23px;line-height:30px}
+.app-prose a{color:var(--accent);text-decoration-line:underline;text-decoration:underline}
+.app-prose figcaption{color:var(--muted-foreground);opacity:1;font-size:16px;line-height:24px}
+.app-prose blockquote{opacity:1;color:var(--muted-foreground)}
+code,pre,kbd,samp,.astro-code code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+.app-prose code{font-size:.9em}
+.app-prose pre{max-width:100%;overflow-x:auto}
+.app-prose table{display:block;max-width:100%;overflow-x:auto}
+.app-prose img{height:auto;max-width:100%}
+main>h1{max-width:100%;overflow-wrap:anywhere;font-size:32px;line-height:40px;color:var(--foreground)}
+#main-content{scroll-margin-top:16px}
+footer p{font-size:14px!important;line-height:22px}footer a{min-height:24px}footer svg{min-width:24px;min-height:24px}
+
+
+header.site-header .site-brand{font-size:18px;line-height:24px}
+.contact-links{display:flex;flex-wrap:wrap;gap:24px}.contact-links a{display:inline-flex;align-items:center;min-height:44px;font-size:18px;font-weight:400}

@@ -1,0 +1,6 @@
+---
+import Socials from './Socials.astro';
+type Props={noMarginTop?:boolean};
+const {noMarginTop=false}=Astro.props;
+---
+<footer class:list={["app-layout",{"mt-auto":!noMarginTop}]}><div class="border-border flex flex-col gap-4 border-t py-6 sm:flex-row sm:items-center sm:justify-between"><p class="text-muted-foreground text-xs">© {new Date().getFullYear()} Ahmad Shabibul Hossain<br/><a class="hover:text-accent underline underline-offset-4" href="https://creativecommons.org/licenses/by-sa/4.0/">Original blog articles: CC BY-SA 4.0 unless noted.</a></p><div class="flex items-center gap-4"><Socials/><a class="text-accent text-sm underline underline-offset-4" href="/feed.xml">RSS</a></div></div></footer>
