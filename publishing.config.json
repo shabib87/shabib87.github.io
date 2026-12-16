@@ -1,0 +1,17 @@
+{
+  "publicationEnabled": false,
+  "canonicalOrigin": "https://www.codewithshabib.com/",
+  "githubPages": {
+    "source": "main",
+    "path": "/",
+    "domain": "www.codewithshabib.com",
+    "httpsEnforced": true
+  },
+  "analytics": {
+    "enabled": false,
+    "productionOnly": true,
+    "provider": "GoatCounter",
+    "endpoint": "https://codewithshabib.goatcounter.com/count",
+    "script": "https://gc.zgo.at/count.js"
+  }
+}

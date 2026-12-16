@@ -1,0 +1,182 @@
+{
+  "reset-core-data-database-inside-application": [],
+  "about-delegation-part-1": [],
+  "about-delegation-part-2": [],
+  "about-delegation-part-3": [],
+  "objective-c-space-for-every-three-digits-of-a-number": [],
+  "shviewpager-custom-control-for-ios": [],
+  "creating-your-own-cocoapod": [],
+  "power-of-inheritance": [],
+  "shtwodimensionalarray-a-simple-and-easy-to-use-two-dimensional-array-for-ios-applications": [],
+  "shviewpager-android-like-view-pager-control-for-ios-version-2-finally": [
+    "shviewpager-in-action-on-ipad",
+    "shviewpager-in-action-on-iphone"
+  ],
+  "delegation-in-ios-and-cocoa": [],
+  "strong-vs-weak-reference-in-cocoa": [],
+  "uitextview-with-similar-look-like-round-rect-uitextfield": [],
+  "introduction-to-strategy-pattern": [
+    "introduction-to-strategy-pattern"
+  ],
+  "dealing-with-telescopic-constructors-anti-pattern": [
+    "the-solution-builder-pattern",
+    "benefits-of-the-builder-pattern",
+    "the-more-swifty-solution-use-default-values"
+  ],
+  "singletons-pattern-or-anti-pattern": [
+    "singletons-pattern-or-anti-pattern",
+    "what-is-a-singleton",
+    "creating-a-singleton",
+    "dealing-with-the-global-access",
+    "should-we-use-singletons",
+    "dependency-injection-over-singleton",
+    "should-we-go-for-singleton-or-not"
+  ],
+  "memory-management-in-swift-strong-reference-retain-cycle": [],
+  "better-architecture-in-ios-breaking-down-massive-view-controller-using-solid-mvp-for-dummies": [
+    "the-network-request",
+    "the-response-object-from-json",
+    "ui-creation-and-dealing-with-user-interaction",
+    "dealing-with-navigation-by-passing-appropriate-data",
+    "deciding-on-the-architecture",
+    "mvp-for-the-rescue"
+  ],
+  "how-to-create-a-swiftui-collectionview": [
+    "the-target-result",
+    "shiny-ios-13-uikit-apis",
+    "a-typical-collection-view",
+    "combine-replacing-delegates-the-declarative-way",
+    "the-feedview-a-swiftui-collectionview",
+    "final-words"
+  ],
+  "mock-dependencies-in-swift-unit-test": [
+    "the-problem",
+    "dependency-injection-to-the-rescue",
+    "a-use-case-scenario",
+    "the-solution-protocol-oriented-programming",
+    "final-words"
+  ],
+  "the-invisible-bug-how-silent-assumptions-sabotage-mobile-systems": [
+    "the-crash-that-defied-logic",
+    "a-pattern-seen-across-teams",
+    "the-debugging-shift--thinking-like-a-scientist",
+    "debugging-the-design-blind-spot-in-plain-sight",
+    "from-ghosts-to-guardrails",
+    "beyond-the-crash--fixing-is-easy-preventing-is-political",
+    "break-the-silence",
+    "debugging-as-systems-thinking",
+    "one-last-thing"
+  ],
+  "designing-for-ambiguity-from-chaos-to-clarity": [
+    "the-ambiguity-trap",
+    "why-specs-matter-even-for-mvps",
+    "breaking-down-the-problem",
+    "anatomy-of-a-lean-product-spec",
+    "mvp-wireframe-lo-fi-example",
+    "backend-alignment-even-without-a-backend",
+    "why-this-matters",
+    "artifact-download",
+    "next-steps"
+  ],
+  "building-a-mcp-rag-server-enhancing-developer-tools-with-contextual-documentation-search": [
+    "whats-the-problem",
+    "breaking-down-the-solution",
+    "mcp-model-context-protocol",
+    "rag-retrieval-augmented-generation",
+    "vector-stores",
+    "how-they-work-together",
+    "building-the-solution",
+    "system-architecture",
+    "setting-up-the-mcp-server",
+    "building-the-rag-pipeline",
+    "real-world-considerations",
+    "performance-tradeoffs",
+    "api-rate-limits",
+    "extending-with-langchain-and-langgraph",
+    "using-it-in-practice",
+    "beyond-documentation-other-applications",
+    "is-it-worth-it",
+    "key-takeaways",
+    "references"
+  ],
+  "architecting-for-testability-in-swift-with-mockable-spyable-and-swift-testing-framework": [
+    "the-simpleweather-app-a-minimal-playground-with-real-constraints",
+    "what-youll-learn",
+    "the-evolution-of-ios-testing-where-we-stand",
+    "cross-platform-testing-ecosystem-analysis",
+    "react-native-with-typescript-and-jest",
+    "the-kotlin-way-with-mockk",
+    "what-about-swift",
+    "the-test-double-spectrum-strategic-choices",
+    "designing-a-testing-strategy-for-swift-systems",
+    "enhancing-swift-testing-implementation-approach",
+    "setting-up-your-testing-infrastructure",
+    "architecting-testable-components",
+    "strategic-use-of-test-doubles",
+    "swiftui-previews-clean-by-design",
+    "testing-asynchronous-workflows",
+    "architectural-limitations-and-strategic-workarounds",
+    "1-type-system-constraints",
+    "2-concrete-class-testing-challenges",
+    "3-global-state-dependencies",
+    "4-static-dispatch",
+    "organizational-testing-strategy",
+    "1-start-small-but-start-intentionally",
+    "2-make-testing-a-first-class-habit",
+    "3-use-the-right-tests-for-the-right-job",
+    "future-evolution-of-swift-testing",
+    "balancing-pragmatism-and-engineering-excellence",
+    "resources"
+  ],
+  "understanding-llms-context-windows-and-token-limits": [
+    "whats-a-token",
+    "so-why-does-this-matter",
+    "a-few-technical-clarifications",
+    "references"
+  ],
+  "what-is-tokenization-and-why-it-matters-for-everyday-ai": [
+    "what-i-wish-id-understood-about-tokenization-earlier",
+    "why-cant-ai-just-read-normal-text",
+    "how-modern-tokenization-actually-works",
+    "why-this-matters-for-your-daily-ai-use",
+    "prompt-limits-and-cut-off-responses",
+    "token-counting-isnt-intuitive",
+    "why-your-non-english-prompts-feel-more-expensive",
+    "the-strawberry-mystery-solved",
+    "when-this-knowledge-actually-saves-you-time-and-money",
+    "the-bottom-line",
+    "tokenization-aware-prompting-practical-tips",
+    "case-sensitivity-matters-more-than-you-think",
+    "why-grammar-actually-affects-ai-performance",
+    "format-choice-affects-token-efficiency",
+    "special-characters-and-symbols",
+    "coherence-over-brevity",
+    "understanding-ais-special-vocabulary",
+    "want-to-dig-deeper"
+  ],
+  "the-cost-of-ignoring-platform-power-in-mobile-development": [],
+  "the-quiet-sabotage-how-frontend-framing-undercuts-mobile-teams": [
+    "mobile-is-not-your-frontend-its-your-frontline",
+    "web-client--mobile-app",
+    "the-language-of-downgrading",
+    "the-technical-reality-everyone-ignores",
+    "where-web-and-mobile-rhyme",
+    "why-this-misconception-persists",
+    "receipts-you-can-use-in-the-room",
+    "a-note-on-cross-platform",
+    "what-leadership-should-change-this-quarter",
+    "my-closing-notes"
+  ],
+  "ai-assisted-workflows-back-to-software-engineering-principles": [
+    "the-fragmentation-tax",
+    "the-portability-trap",
+    "fundamentals-never-changed",
+    "the-software-engineering-reality"
+  ],
+  "using-notion-as-shared-memory-across-claude-surfaces": [
+    "the-memory-gap",
+    "notion-as-the-shared-layer",
+    "making-it-efficient",
+    "the-tradeoffs"
+  ]
+}

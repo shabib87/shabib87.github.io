@@ -1,0 +1,63 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import LinkedInNotes from '@/components/LinkedInNotes.astro';
+import LinkedInMark from '@/assets/icons/socials/linkedin.svg';
+import Mail from '@/assets/material/mail.svg';
+import Forward from '@/assets/material/arrow_forward.svg';
+import {homeIntro,selectedWriting,publicContact} from '@/authority';
+---
+<Layout title="Code with Shabib — Mobile Systems / Platform & AI" description={homeIntro}>
+<div class="homepage-iteration">
+<Header />
+<main id="main-content" tabindex="-1" class="field-home">
+  <div class="intro-wrap app-layout"><section class="introduction" aria-labelledby="intro-title">
+    <h1 id="intro-title">Hi, I’m Shabib.</h1>
+    <p class="orientation">Mobile systems / Platform &amp; AI</p>
+    <p class="intro">{homeIntro}</p>
+  </section></div>
+  <section id="start-here" class="writing-section" aria-labelledby="selected-title">
+    <div class="writing-inner app-layout"><h2 id="selected-title">Featured reads</h2>
+    <div class="writing-grid writing-list">
+      {selectedWriting.map((item,index)=><article class="writing-card" data-selected-writing={item.id}>
+        <a class="card-link" href={item.href}>
+          <p class="writing-theme">{item.theme}{'label' in item && <> · {item.label}</>}</p>
+          <h3 id={`writing-title-${index}`}><span>{item.title}</span><Forward aria-hidden="true" focusable="false" /></h3>
+          <p class="summary" id={`writing-summary-${index}`}>{item.description}</p>
+        </a>
+      </article>)}
+    </div>
+    <p id="quick-links" class="archive"><a href="/posts/">View all articles <span aria-hidden="true">→</span></a></p></div>
+  </section>
+  <div class="linkedin-wrap app-layout"><LinkedInNotes /></div>
+  <section id="contact" class="contact app-layout" aria-labelledby="contact-title"><h2 id="contact-title">Get in touch</h2><p class="contact-links"><a href={publicContact.linkedIn}><LinkedInMark aria-hidden="true" focusable="false" />LinkedIn</a><a href={publicContact.email}><Mail aria-hidden="true" focusable="false" />Email</a></p></section>
+</main>
+<Footer />
+</div>
+</Layout>
+<style>
+.homepage-iteration{display:flex;flex-direction:column;min-height:100svh}
+.homepage-iteration :global(.app-layout){max-width:1120px}
+.field-home{padding-top:32px;padding-bottom:36px}
+.introduction{background:linear-gradient(130deg,var(--background),var(--muted));padding:28px 24px}
+h1{font-size:28px;line-height:36px;letter-spacing:-.02em;margin:0 0 12px}
+.orientation{font-size:16px;line-height:24px;color:var(--muted-foreground);margin:0 0 16px}
+.intro{margin:0;color:var(--muted-foreground);font-size:18px;line-height:28px;max-width:64ch}
+.writing-section{margin-top:56px;padding:40px 0;background:var(--muted)}
+h2{font-size:18px;line-height:26px;margin:0}
+.writing-inner>h2{margin-bottom:24px}
+.writing-grid{display:grid;grid-template-columns:1fr;gap:24px}
+.writing-card{min-width:0;border:1px solid color-mix(in srgb,var(--border) 55%,var(--background));background:var(--background)}
+.card-link{display:flex;flex-direction:column;min-height:100%;padding:28px;color:var(--foreground);text-decoration:none}
+.card-link:hover h3{text-decoration:underline;text-underline-offset:.2em}
+.writing-theme{font-size:15px;line-height:24px;color:var(--muted-foreground);margin:0 0 12px}
+h3{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.2em;font-size:25px;line-height:32px;letter-spacing:-.01em;margin:0}
+h3 :global(svg){width:20px;height:20px;flex:none;fill:var(--accent);margin-top:6px}
+.summary{font-size:18px;line-height:28px;color:var(--muted-foreground);margin:12px 0 0}
+.archive{margin:32px 0 0;padding-top:24px;border-top:1px solid var(--border)}
+.archive a{display:inline-flex;align-items:center;min-height:44px;gap:8px}
+.contact-links a{gap:8px}.contact-links :global(svg){width:20px;height:20px;flex:none}.contact-links :global(svg:not(.icon-tabler)){fill:currentColor}.contact{margin-top:56px}.contact p{margin:12px 0 0}
+@media(min-width:720px){.writing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.introduction{padding:36px}}
+@media(min-width:1100px){.writing-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>

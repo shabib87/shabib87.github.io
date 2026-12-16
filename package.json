@@ -1,0 +1,54 @@
+{
+  "name": "code-with-shabib",
+  "type": "module",
+  "version": "6.1.0",
+  "engines": {
+    "node": ">=26.8.2"
+  },
+  "scripts": {
+    "dev": "node scripts/run-astro.mjs dev",
+    "check": "node scripts/run-astro.mjs check",
+    "build": "node scripts/clean-site-cache.mjs && node scripts/run-astro.mjs build && pagefind --site dist",
+    "preview": "node scripts/run-astro.mjs preview",
+    "test": "node scripts/test-site.mjs && node --test scripts/test-fragments.mjs scripts/test-final-pass.mjs && node --test scripts/test-selected-note.mjs",
+    "verify:routes": "node scripts/verify-built-site.mjs",
+    "verify:public": "node scripts/verify-built-site.mjs",
+    "audit:dependencies": "pnpm audit --json",
+    "guard:publish": "node scripts/guard-publish.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.8",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.2",
+    "dayjs": "1.11.23",
+    "lodash.kebabcase": "4.1.1",
+    "rehype-callouts": "2.2.0",
+    "slugify": "1.6.9",
+    "tailwindcss": "4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@astrojs/markdown-remark": "7.4.0",
+    "@pagefind/default-ui": "1.6.0",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/lodash.kebabcase": "4.1.9",
+    "esbuild": "0.28.2",
+    "pagefind": "1.6.0",
+    "typescript": "6.0.3",
+    "vite": "8.4.4"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "private": true,
+  "pnpm": {
+    "overrides": {
+      "yaml@2.7.1": "2.8.3",
+      "fast-uri@3.1.2": "3.1.9",
+      "source-map-js@1.2.1": "1.2.2",
+      "postcss-selector-parser@6.0.10": "6.1.5",
+      "zod@4.4.3": "4.6.7",
+      "svgo@4.1.0>css-what": "8.1.0",
+      "css-select@6.0.0>css-what": "8.1.0"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "using-notion-as-shared-memory-across-claude-surfaces": {
+    "id": "https://www.codewithshabib.com/using-notion-as-shared-memory-across-claude-surfaces",
+    "published": "2026-03-31T00:00:00-04:00",
+    "updated": "2026-03-30T20:00:00-04:00"
+  },
+  "ai-assisted-workflows-back-to-software-engineering-principles": {
+    "id": "https://www.codewithshabib.com/ai-assisted-workflows-back-to-software-engineering-principles",
+    "published": "2026-02-24T00:00:00-05:00",
+    "updated": "2026-03-01T19:00:00-05:00"
+  },
+  "the-quiet-sabotage-how-frontend-framing-undercuts-mobile-teams": {
+    "id": "https://www.codewithshabib.com/the-quiet-sabotage-how-frontend-framing-undercuts-mobile-teams",
+    "published": "2025-10-06T00:00:00-04:00",
+    "updated": "2025-10-06T10:02:04-04:00"
+  },
+  "the-cost-of-ignoring-platform-power-in-mobile-development": {
+    "id": "https://www.codewithshabib.com/the-cost-of-ignoring-platform-power-in-mobile-development",
+    "published": "2025-10-01T00:00:00-04:00",
+    "updated": "2025-09-30T20:00:00-04:00"
+  },
+  "what-is-tokenization-and-why-it-matters-for-everyday-ai": {
+    "id": "https://www.codewithshabib.com/what-is-tokenization-and-why-it-matters-for-everyday-ai",
+    "published": "2025-06-04T00:00:00-04:00",
+    "updated": "2025-06-03T23:25:00-04:00"
+  },
+  "understanding-llms-context-windows-and-token-limits": {
+    "id": "https://www.codewithshabib.com/understanding-llms-context-windows-and-token-limits",
+    "published": "2025-05-31T00:00:00-04:00",
+    "updated": "2025-05-30T23:25:00-04:00"
+  },
+  "architecting-for-testability-in-swift-with-mockable-spyable-and-swift-testing-framework": {
+    "id": "https://www.codewithshabib.com/architecting-for-testability-in-swift-with-mockable-spyable-and-swift-testing-framework",
+    "published": "2025-05-21T00:00:00-04:00",
+    "updated": "2025-05-21T08:00:00-04:00"
+  },
+  "building-a-mcp-rag-server-enhancing-developer-tools-with-contextual-documentation-search": {
+    "id": "https://www.codewithshabib.com/building-a-mcp-rag-server-enhancing-developer-tools-with-contextual-documentation-search",
+    "published": "2025-05-13T00:00:00-04:00",
+    "updated": "2025-05-13T08:00:00-04:00"
+  },
+  "designing-for-ambiguity-from-chaos-to-clarity": {
+    "id": "https://www.codewithshabib.com/designing-for-ambiguity-from-chaos-to-clarity",
+    "published": "2025-05-06T00:00:00-04:00",
+    "updated": "2025-05-06T11:31:09-04:00"
+  },
+  "the-invisible-bug-how-silent-assumptions-sabotage-mobile-systems": {
+    "id": "https://www.codewithshabib.com/the-invisible-bug-how-silent-assumptions-sabotage-mobile-systems",
+    "published": "2025-04-29T00:00:00-04:00",
+    "updated": "2026-03-02T11:20:00-05:00"
+  }
+}

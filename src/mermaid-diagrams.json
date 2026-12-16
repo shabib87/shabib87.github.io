@@ -1,0 +1,9 @@
+{
+  "506ad2fc56a3634653b50c0fb8ef637718674733389eb9415bcc09d95667f120": {
+    "src": "/assets/diagrams/mcp-rag-architecture.svg",
+    "width": 1357,
+    "height": 254,
+    "alt": "MCP RAG architecture: Developer in Cursor, Cursor AI Assistant, MCP RAG Server, vector store, SuperNova HTML documentation, and HuggingFace embeddings; labelled arrows show questions, tool calls, search queries, relevant chunks, contextual results, enhanced answers, processing, and storage.",
+    "svgSha256": "b419fc0e6b15323bcd3fe24805ef9b09867d6a896eefa562545ea37af7fd2c44"
+  }
+}

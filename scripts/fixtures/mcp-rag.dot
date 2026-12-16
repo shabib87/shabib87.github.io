@@ -1,0 +1,22 @@
+digraph MCP_RAG {
+ graph [rankdir=LR,bgcolor="white",fontname="Arial",pad="0.25",nodesep="0.55",ranksep="1.3"];
+ node [shape=box,style="rounded,filled",fillcolor="#f4f8fc",color="#286090",fontname="Arial",fontsize=16,margin="0.18,0.12"];
+ edge [fontname="Arial",fontsize=12,color="#40546a",fontcolor="#23384d"];
+ Dev [label="Developer in Cursor"];
+ Cursor [label="Cursor AI Assistant"];
+ MCP [label="MCP RAG Server"];
+ subgraph cluster_server {
+  label="MCP RAG Server";color="#8ba8bd";style="rounded";fontname="Arial";fontsize=18;
+  Vector [label="Vector Store"];
+  Docs [label="SuperNova HTML Docs",shape=cylinder];
+  Embed [label="HuggingFace Embeddings"];
+ }
+ Dev -> Cursor [label="Ask Question"];
+ Cursor -> MCP [label="MCP Tool Call",dir=both];
+ MCP -> Vector [label="Search Query"];
+ Vector -> MCP [label="Relevant Chunks"];
+ MCP -> Cursor [label="Contextual Results"];
+ Cursor -> Dev [label="Enhanced Answer"];
+ Docs -> Embed [label="Process & Chunk"];
+ Embed -> Vector [label="Store"];
+}

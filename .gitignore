@@ -1,32 +1,3 @@
-# macOS specific
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Jekyll build output
-_site/
-.sass-cache/
-.jekyll-cache/
-.jekyll-metadata
-
-# Bundler
-.bundle/
-vendor/bundle/
-
-# Logs
-*.log
-
-# Private local drafts
-_drafts/
-
-# Claude Code local config
-.claude/settings.local.json
-
-# Playwright MCP snapshots
-.playwright-mcp/
-
-# Local tooling caches
-.pre-commit-cache/
-.venv-tools/
-.glassbox/latest-review.md
-.glassbox/review-mmpulsetc8qlyfby.md
+node_modules/
+dist/
+.astro/

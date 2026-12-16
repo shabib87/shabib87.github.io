@@ -1,84 +1,43 @@
-<p align="left">
-  <img src="assets/images/logo-transparent.png" alt="Code with Shabib" width="200">
-</p>
+# Code with Shabib
 
-# codewithshabib.com
+Private candidate using the AstroPaper v6.1.0 layout and the security-updated Astro 7.4.7 framework. This directory contains only public
+writing and assets, website source, and website build/validation configuration.
 
-This is my personal blog and writing archive. I occasionally share thoughts on programming, technology, and the craft of building software — with the occasional dive into life and systems thinking.
+## Local development
 
-> 📌 This is a personal project. I’m not accepting issues, pull requests, or contributions.
+Use the Node version in .nvmrc and pnpm 10.33.0.
 
-## AI Workflow
-
-This repo includes a repo-local AI workflow for brainstorming, drafting, validating, publishing,
-auditing site quality, and packaging changes for review. Reusable repo workflow prompt files live
-under `.codex/prompts/`. In VS Code or Cursor, reference them with `@.codex/prompts/...`. Start
-with
-[`./.codex/docs/README.md`](./.codex/docs/README.md).
-
-## Local Setup
-
-The local setup contract is intentionally narrow:
-
-- Required on the machine: `ruby`, `git`, and `homebrew`
-- Repo-managed and bootstrapped by `make setup`: Bundler, a pinned repo-local `pre-commit`,
-  and pinned lint/security hooks for ShellCheck, actionlint, and Semgrep
-- Ruby is pinned via `.ruby-version`, and Bundler installs are isolated to `vendor/bundle`
-  with the lockfile treated as authoritative
-
-Run:
-
-```bash
-make setup
+```sh
+pnpm install --frozen-lockfile
+pnpm test
+pnpm check
+pnpm build
+pnpm verify:public
+pnpm preview
 ```
 
-After setup, the repo-managed `pre-commit` lives under `.venv-tools/`, and git hooks are
-installed automatically for both `pre-commit` and `pre-push`.
+The preview command binds to 127.0.0.1 only. Inspect the URL printed by the server.
+No production preview URL is configured. No analytics script is included.
+The production-only analytics choice is inert in publishing.config.json.
 
-That means normal `git commit` and `git push` already run the configured checks.
+## Validation
 
-Use these commands only when you want an explicit manual verification pass:
+Source tests check public-content integrity, approved copy, Atom IDs/dates,
+historical fragment IDs, the static diagram, workflow permissions, and publishing
+boundaries. The post-build verifier checks exact routes, fragments, links, XML,
+static output paths, scripts, and schema counts.
 
-```bash
-make qa-local
-make check
-./.venv-tools/bin/pre-commit run --all-files
-./.venv-tools/bin/pre-commit run --hook-stage pre-push --all-files
+```sh
+pnpm audit --json
+pnpm guard:publish
 ```
 
-## Editorial Commands
+The publishing guard intentionally exits with failure: no release is authorized
+or implemented in this candidate. CI is validation-only.
 
-```bash
-make validate-draft PATH=_drafts/post.md
-make qa-publish PATH=_drafts/post.md
-make publish-draft PATH=_drafts/post.md DATE=YYYY-MM-DD
-```
+## Content and licences
 
-`make publish-draft` now removes the source file from `_drafts/` after a successful publish.
-Use `KEEP_DRAFT=1` to opt out for one run:
-
-```bash
-make publish-draft PATH=_drafts/post.md DATE=YYYY-MM-DD KEEP_DRAFT=1
-```
-
-## Acknowledgments
-
-This site is powered by [Jekyll](https://jekyllrb.com/) and the
-[Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme by Michael Rose.
-Both are open source and licensed under the [MIT License](https://opensource.org/licenses/MIT).
-
----
-
-## License
-
-This project uses a hybrid license model:
-
-- Content in the `_posts` directory is licensed under the
-  [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
-  You may share or adapt blog posts with proper attribution and the same license.
-
-- All other content in this repository (e.g., layouts, config, assets) is proprietary and not licensed for reuse.
-
-See [`LICENSE.md`](LICENSE.md) for full terms.
-
-© 2026 Ahmad Shabibul Hossain (CodeWithShabib). All rights reserved.
+Existing article bodies and credits are retained. Writing remains CC BY-SA 4.0.
+AstroPaper source is MIT licensed; see LICENSE. Historical third-party images
+retain their existing source and attribution links. No claim about licence or
+privacy compliance is made by these checks.
