@@ -8,7 +8,7 @@
     "httpsEnforced": true
   },
   "analytics": {
-    "enabled": false,
+    "enabled": true,
     "productionOnly": true,
     "provider": "GoatCounter",
     "endpoint": "https://codewithshabib.goatcounter.com/count",

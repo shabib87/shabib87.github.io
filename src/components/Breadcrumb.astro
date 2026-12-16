@@ -65,7 +65,7 @@ if (breadcrumbList[0] === "tags" && !isNaN(Number(breadcrumbList[2]))) {
       <a href={getRelativeLocaleUrl(locale, "")} class="opacity-80">
         {t.nav.home}
       </a>
-      <span aria-hidden="true" class="opacity-80">&raquo;</span>
+      <span aria-hidden="true" class="opacity-80" style="margin-inline: 0.25rem">&raquo;</span>
     </li>
     {
       breadcrumbList.map((breadcrumb, index) =>
@@ -87,7 +87,7 @@ if (breadcrumbList[0] === "tags" && !isNaN(Number(breadcrumbList[2]))) {
             >
               {navLabels[breadcrumb] ?? decodeSegment(breadcrumb)}
             </a>
-            <span aria-hidden="true" class="opacity-70">
+            <span aria-hidden="true" class="opacity-70" style="margin-inline: 0.25rem">
               &raquo;
             </span>
           </li>

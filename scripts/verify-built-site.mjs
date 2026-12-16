@@ -39,6 +39,7 @@ const publishing=JSON.parse(read('publishing.config.json'));
 for(const f of files.filter(f=>f.endsWith('.html'))){
  const html=read(f);const ids=attrs(html);expect(new Set(ids).size===ids.length,'Duplicate HTML IDs '+f);
  if(/<html\b/i.test(html)){
+  expect((html.match(/id="goatcounter-loader"/g)||[]).length===(publishing.publicationEnabled&&publishing.analytics.enabled?1:0),'Wrong analytics profile '+f);
   const noindex=[...html.matchAll(/<meta\b[^>]*>/gi)].some(([tag])=>/\bname=["']robots["']/i.test(tag)&&/\bcontent=["'][^"']*\b(?:noindex|none)\b/i.test(tag));
   expect(noindex===(!publishing.publicationEnabled||f==='dist/404.html'),'Wrong robots indexing profile '+f);
  }
@@ -53,7 +54,8 @@ for(const f of files.filter(f=>f.endsWith('.html'))){
 }
 for(const f of files.filter(f=>/\.(?:html|js|css|xml|svg|json|txt)$/.test(f))){
  const text=read(f);
- expect(!/giscus|googletagmanager\.com|google-analytics\.com|gtag\s*\(|data-goatcounter|gc\.zgo\.at/i.test(text),'Tracking/comment code in private output '+f);
+ if(/data-goatcounter|gc\.zgo\.at|codewithshabib\.goatcounter\.com/i.test(text))expect(publishing.publicationEnabled&&publishing.analytics.enabled&&f.endsWith('.html')&&text.includes('id="goatcounter-loader"')&&text.split('https://gc.zgo.at/count.js').length===2&&text.split('https://codewithshabib.goatcounter.com/count').length===2,'Unexpected analytics output '+f);
+ expect(!/giscus|googletagmanager\.com|google-analytics\.com|gtag\s*\(/i.test(text),'Unexpected tracking/comment code '+f);
  expect(!/Agent Contract: Repository Execution Policy|# PRD: codewithshabib|# TRD: codewithshabib|\.agents\/skills\//.test(text),'Internal text in output '+f);
  expect(!/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|\bAKIA[A-Z0-9]{16}\b|\bghp_[A-Za-z0-9]{36}\b/.test(text),'Secret-pattern finding '+f);
 }
