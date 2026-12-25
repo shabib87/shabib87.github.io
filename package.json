@@ -48,7 +48,9 @@
       "postcss-selector-parser@6.0.10": "6.1.5",
       "zod@4.4.3": "4.6.7",
       "svgo@4.1.0>css-what": "8.1.0",
-      "css-select@6.0.0>css-what": "8.1.0"
+      "svgo@4.1.0>css-select": "7.0.0",
+      "css-select@7.0.0>css-what": "8.1.0",
+      "css-select@7.0.0>domutils": "4.1.2"
     }
   }
 }
